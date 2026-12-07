@@ -1,2 +1,5 @@
-# KONG-NET-3D-Modeling-VFX-Motion-Graphic-Portfolio.github.io
-Experienced in character modeling, product visualization, 3D animation, visual effects compositing, and motion graphics. Known for strong teamwork, creative problem-solving, and delivering high-impact visuals under tight deadlines.
+# Kong Net — 3D, VFX & Motion Graphic Portfolio
+
+Single-page portfolio website. Everything (icons, photos, CV) is embedded in `index.html`.
+
+Live: https://YOUR-USERNAME.github.io/kong-net-portfolio/
